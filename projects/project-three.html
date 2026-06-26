@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Customer Analytics Automation Tool — Vahini Samhi Penmatsa</title>
+<script>(function(){var t=localStorage.getItem("theme");if(t!=="light")document.documentElement.setAttribute("data-theme","dark");})();</script>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="logo" href="../index.html">Vahini Samhi Penmatsa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../projects.html" class="active">Projects</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <header class="page-header container">
+    <p><a href="../projects.html">← Back to Projects</a></p>
+    <h1 class="page-title">Customer Analytics Automation Tool</h1>
+    <p class="page-subtitle">A Key-Vault-configured, Azure-hosted agentic pipeline that turns SEC filings and company news into AI-generated intelligence reports.</p>
+    <p style="color:var(--text-muted); font-size:0.9rem;">Built as part of a client engagement at Feuji. Code is private, no public repo.</p>
+  </header>
+
+  <section class="section container reveal">
+    <p>
+      Built at Feuji for a manufacturing client to automate competitor and
+      supply-chain monitoring, replacing a 6-person team's manual tracking
+      of news and filings.
+    </p>
+
+    <h2 class="section-title" style="margin-top:32px;">Key Achievements</h2>
+
+    <h3 style="font-size:1.05rem; margin-bottom:6px;">Automated Intelligence Pipeline</h3>
+    <p>
+      Built a 4-stage pipeline that pulls SEC filings and news on tracked
+      competitors, suppliers, and logistics partners, surfaces relevant
+      items via semantic search, and generates intelligence summaries with
+      a LangChain-orchestrated LLM agent.
+    </p>
+
+    <h3 style="font-size:1.05rem; margin-top:20px; margin-bottom:6px;">Key-Vault-Only Configuration</h3>
+    <p>
+      Designed a zero-redeploy configuration architecture using Azure Key
+      Vault and Managed Identity authentication, with no hardcoded
+      secrets.
+    </p>
+
+    <h3 style="font-size:1.05rem; margin-top:20px; margin-bottom:6px;">Client-Facing Delivery</h3>
+    <p>
+      Built the client-facing layer: scheduled per-client email reports
+      (Power Automate) and a Copilot 365 executive dashboard.
+    </p>
+  </section>
+
+  <section class="section container reveal">
+    <h2 class="section-title">Technologies Used</h2>
+    <ul class="tech-stack-list">
+      <li>Python</li>
+      <li>LangChain</li>
+      <li>Vector Database</li>
+      <li>Azure SQL Database</li>
+      <li>Azure Key Vault</li>
+      <li>Azure Logic Apps</li>
+      <li>SharePoint</li>
+      <li>Azure OpenAI</li>
+      <li>Docker</li>
+      <li>Azure DevOps</li>
+      <li>Power Automate</li>
+      <li>Copilot 365</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Vahini Samhi Penmatsa</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

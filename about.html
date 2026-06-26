@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — Vahini Samhi Penmatsa</title>
+<script>(function(){var t=localStorage.getItem("theme");if(t!=="light")document.documentElement.setAttribute("data-theme","dark");})();</script>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="logo" href="index.html">Vahini Samhi Penmatsa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="section container">
+    <h2 class="section-title reveal">Who Am I</h2>
+    <div class="about-grid reveal">
+      <img class="about-photo" src="assets/img/profile.jpg" alt="Vahini Samhi Penmatsa" onerror="this.style.display='none'" />
+      <div class="about-card">
+        <p>
+          Hi, I'm Vahini! I was born and raised in Minneapolis, Minnesota.
+          I graduated from Rosemount High School in 2021, then went on to
+          earn my B.S. in Computer Science &amp; Data Science from the
+          University of Minnesota Twin Cities in 2025.
+        </p>
+        <p>
+          I picked up programming at 15 in my AP Computer Science
+          Principles class, and I've been hooked ever since.
+        </p>
+        <p>
+          Outside of work, I love to read and I'm always looking for a
+          new hobby to get into.
+        </p>
+        <p>
+          My experience lies in full-stack development and applied AI.
+          Let's connect!
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Vahini Samhi Penmatsa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

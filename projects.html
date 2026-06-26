@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — Vahini Samhi Penmatsa</title>
+<script>(function(){var t=localStorage.getItem("theme");if(t!=="light")document.documentElement.setAttribute("data-theme","dark");})();</script>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="logo" href="index.html">Vahini Samhi Penmatsa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="section container">
+    <h2 class="section-title reveal">Projects</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+        <span class="project-badge">Personal</span>
+        <h3>Fashion Trend Analyzer</h3>
+        <p class="project-blurb">A computer vision + RAG/agent pipeline that detects and clusters fashion trends from product images, served through a distributed AWS ingestion layer and a chat agent.</p>
+        <div class="project-links">
+          <a href="projects/project-one.html">View Details →</a>
+          <a href="https://github.com/penvahini/fashion_trend_analyzer" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-badge">Work</span>
+        <h3>SDLC Hub</h3>
+        <p class="project-blurb">A multi-agent, MCP-orchestrated developer platform at Florida Blue that auto-generates Rally tickets, diagrams, charts, and documentation through one chatbot.</p>
+        <div class="project-links">
+          <a href="projects/project-four.html">View Details →</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-badge">Work</span>
+        <h3>Customer Analytics Automation Tool</h3>
+        <p class="project-blurb">An Azure pipeline at Feuji that turns SEC filings and news into AI-generated intelligence reports, delivered via scheduled client emails and a Copilot 365 dashboard.</p>
+        <div class="project-links">
+          <a href="projects/project-three.html">View Details →</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-badge">Personal</span>
+        <h3>Drone Uber Simulation System</h3>
+        <p class="project-blurb">A full-stack simulation of an on-demand drone delivery service over a campus map, with multi-algorithm pathfinding, battery management, and real-time trip tracking.</p>
+        <div class="project-links">
+          <a href="projects/project-two.html">View Details →</a>
+          <a href="https://github.com/penvahini/uber_drone_sim" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-badge">Work</span>
+        <h3>Light Blue</h3>
+        <p class="project-blurb">Punch Through's flagship BLE Explorer app for iOS. Led its Objective-C-to-Swift MVVM-C architecture overhaul, UI redesign, and CircleCI pipeline stabilization.</p>
+        <div class="project-links">
+          <a href="projects/project-five.html">View Details →</a>
+          <a href="https://apps.apple.com/us/app/lightblue/id557428110" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <span class="project-badge">Personal</span>
+        <h3>Maize Nitrogen Response</h3>
+        <p class="project-blurb">A computational genomics project analyzing maize gene expression under nitrogen stress, using WGCNA network analysis and GO enrichment to identify key stress-response genes.</p>
+        <div class="project-links">
+          <a href="projects/project-six.html">View Details →</a>
+          <a href="https://github.com/penvahini/maize-nitrogen-response" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Vahini Samhi Penmatsa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
